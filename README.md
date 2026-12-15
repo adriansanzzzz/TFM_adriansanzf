@@ -1,4 +1,4 @@
-# Generación de explicaciones contrafactuales zero-shot en LLMs para la inferencia del lenguaje natural
+# Estudio de la generacion de explicaciones contrafactuales zero-shot en LLMs en la tarea de inferencia del lenguaje natural
 
 Trabajo de Fin de Máster (TFM) — Máster Universitario en Ciencia de Datos  
 Universitat Oberta de Catalunya (UOC)  
