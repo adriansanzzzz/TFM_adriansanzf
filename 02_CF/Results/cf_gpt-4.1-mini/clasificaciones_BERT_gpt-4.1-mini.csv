@@ -1,0 +1,217 @@
+idx,premise,hypothesis,label_FacebookAI/roberta-large-mnli
+0,The little boy in jean shorts kicks the soccer ball.,A little boy is playing soccer.,entailment
+1,Friends running a race hand in hand.,The people running hand and hand are friends.,entailment
+2,The woman in the black shirt attempts to find her bike in the midst of the crowded street.,A woman wearing a shirt is on a crowded street.,entailment
+3,Man walking with tall buildings with reflections behind him.,The man was walking next to tall buildings.,entailment
+4,A construction man appears to be staring at a device.,A man looks at a piece of technology.,entailment
+5,An Indian man standing on the bank of a river.,He is near the river.,entailment
+6,Several people wearing foil crowns gathered around a table eating.,A group of people are around eating.,entailment
+7,A single file line of children walk in front of a building.,Children in a line walk in front of a building.,entailment
+8,A man is standing in coconuts while trying to open one.,A man attempts to open a coconut while standing in them.,entailment
+9,A woman wearing a red scarf raises her hand as she walks in a parade.,A woman raises her hand as she walks in a parade.,entailment
+10,Two men in animal print pants sleep on a white bed.,Two guys are sleeping on a bed.,entailment
+11,A man is walking away from tents with the word Camden on them.,"The man walks away from tents of the campy supply company ""Camden"".",neutral
+12,An Asian young man is drinking out of a metal cup.,The young man is drinking.,entailment
+13,A group of young people with instruments are on stage.,People are using instruments.,entailment
+14,A child slides down a colorful slide while another child watches,A child watches a friend slide down the colorful slide.,neutral
+15,"A black dog is drinking next to a brown and white dog that is looking at an orange ball in the lake, whilst a horse and rider passes behind.",Two short haired dogs of different colors enjoying a drink by a lake.,entailment
+16,The exhaustion in the woman's face while she continues to ride her bicycle in the competition.,A tall person on a bike is taking part in a competition.,neutral
+17,Four black teenagers are playing basketball inside a gymnasium while another one watches.,Four teenagers are playing a basketball game.,entailment
+18,People laying in massage chairs,People in chairs.,entailment
+19,Two men are standing in front of musical mixing equipment.,There are people by musical equipment.,entailment
+20,Several children playing outside,A lot of children are playing outside.,entailment
+21,Boy standing in line in a grocery store with his items on the conveyor belt.,The boy is in line.,entailment
+22,"A man in an apron sits at a table in front of a restaurant, while another man crosses the street with a purple gift bag and rolling luggage.",The man rests.,entailment
+23,Two people are walking down the street holding hands in the fall.,A couple of people holding hands.,entailment
+24,A young puppy suckles from his mother.,The puppy suckles.,entailment
+25,a girl wearing pink shoes jumps off a swing in a park,The girl is wearing pink.,entailment
+26,A young man with blond dreadlocks sits on a wall reading a newspaper as a woman and a young girl pass by.,The young man is reading the newspaper as a women and young girl walk by.,entailment
+27,"Two young girls are playing large stringed instruments behind music stands, with a window in the background.",The girls are practicing their music in front of a window.,entailment
+28,Three men and two women stand facing the ocean from the shore on a sunny day.,People stand in the shore.,entailment
+29,A woman in orange performs with puppets while a little boy in a monkey costume walks by.,The puppeteer has puppets.,entailment
+30,A young woman is singing into a microphone.,This woman is in a music group.,neutral
+31,Two people are sitting under a tent while another stands.,People are seated under a tent.,entailment
+32,An older man in a blue shirt planting seed in pots with potting soil.,An elderly man plating.,contradiction
+33,A man in swimming trunks kicking a ball at the beach.,A man wearing swimming trunks kicks a ball.,entailment
+34,A child wearing a green t-shirt takes his first steps across a playground bridge.,A child on a playset.,entailment
+35,"Four men wearing orange jackets and red hats, walking near a wavy trimmed bush.",The four men are in jackets.,entailment
+36,Chevrolet car on display at a convention,A car on display at a convention for enthusiasts.,neutral
+37,A musician with short blond-hair and wearing a blue scarf and vest plays a string instrument while singing.,A person wearing a scarf,entailment
+38,A man in a blue jacket riding a bike,A man wearing blue is on a bike.,entailment
+39,"A man wearing a top-hat, blue plaid pajama pants, a white shirt, and gold embroidered vest stands in front of an American Flag under a colorfully painted street-front, and speaks to a crowd from a microphone.",A man is speaking to a crowd.,entailment
+40,A young child is jumping into the arms of a woman wearing a black swimming suit while in a pool.,Woman catching a child in a pool.,entailment
+41,A young blond girl with a red and blue mark on her cheek.,a young girl with a mark on her cheek,entailment
+42,Two dogs biting each other playfully while jumping,Two dogs are playing.,entailment
+43,Four guys with guns and army gear.,The four guys have weapons.,entailment
+44,Seven people are riding bikes on a sandy track.,People are riding bikes on a track.,entailment
+45,Two men dressed in white robes and red capes ride bicycles while carrying staffs topped with skulls.,The two men are dressed in white robes and red capes.,entailment
+46,Many people have painted faces at night.,The people have painted faces.,entailment
+47,A group of men are on scaffolds painting a wall.,The men are painting the wall as a team.,neutral
+48,A man carries his belongings on a wheeled carrier in front of a back drop of graffiti.,The man owns a wheeled carrier.,entailment
+49,A woman wearing a yellow and white outfit is exiting the vehicle while using city transportation.,A woman dressed in white and yellow exits a vehicle.,entailment
+50,A man in red and black about to strike a tennis ball.,A man is playing tennis.,entailment
+51,This is a man in a photo booth.,Someone in a photo booth.,entailment
+52,This is a man in a photo booth.,Someone in a photo booth.,entailment
+53,"A girl in a green knit cap stands ready to push a sled, with a little boy behind her.",A girl in green is with a sled and a little boy.,entailment
+54,A man on a bicycle stops for a rest with his leashed dogs.,The dogs are leashed.,entailment
+55,"A young man dressed in a black t-shirt, blue jeans and a blue baseball cap performs a skateboarding trick on a granite bench in front of a pharmacy building.",Man in front of pharmacy with skateboard.,entailment
+56,Little kids enjoy sprinklers by running through them outdoors.,Children are enjoying sprinklers.,entailment
+57,Two teenagers in green and brown coats pose for a picture while out shopping.,The two teenagers are shopping.,entailment
+58,"Two young men sitting at the end of a long table eating; there are 3 plates full of food, two glasses with a yellow colored drink and a small orange case on the table.",A small orange case is on the table.,entailment
+59,"Two young men sitting at the end of a long table eating; there are 3 plates full of food, two glasses with a yellow colored drink and a small orange case on the table.",A small orange case is on the table.,entailment
+60,Several men dressed in Renaissance outfits.,Humans in outfits,entailment
+61,"A little girl wearing a pink, yellow and white bathing suit, gets wet from a splash of water.",A girl gets wet from a splash of water.,entailment
+62,A man sits on a bench beside his bike while viewing the scenery around him overlooking a busy city.,The man sits on a bench with his bike.,entailment
+63,Two women eating lunch in a cafe smile at the photographer.,The ladies are eating at a cafe.,entailment
+64,A young dark-haired woman crouches on the banks of a river while washing dishes.,A woman washes dishes in the river.,entailment
+65,A goalie tries to catch a ball during a soccer game.,a player is trying to catch the ball.,entailment
+66,A young boy and his dog play at the edge of a public beach.,the kid plays with his dog,entailment
+67,A cyclists rides up a hill amid cheering bystanders.,The cyclist is riding uphill.,entailment
+68,A man is navigating a boat.,A man is steering a boat.,entailment
+69,An elderly man sleeping in a outdoor chair while another woman sits next to him.,An old man rests in a chair outside.,entailment
+70,A man takes a nap on the sidewalk in a busy city.,A man sleeping.,entailment
+71,A man wearing yellow sneakers and a black vest is on a water board and hangs onto a waterski line that appears to be towed by a boat.,A man in yellow sneakers is at a body of water.,entailment
+72,a group of people riding bikes in a marathon as people line the street.,People are riding bikes.,entailment
+73,A man in blue clothing carries a yellow bucket while walking in the water near a pelican.,A man with a bucket in the water.,entailment
+74,Man plays electronic drum set in band.,The man is drummer in the band.,entailment
+75,Flaming are shooting from the rear of a race car.,Flames are shooting from the race car.,entailment
+76,A brown kid wearing jeans and no shirt is weaving a straw rug.,A kid with no shirt does something with straw.,entailment
+77,Two people are sitting under a tent while another stands.,Two people sitting under a tent while another is standing.,entailment
+78,"A woman is standing near the water, looks to be throwing something.",The woman is standing near the water.,entailment
+79,A man talks to two guards as he holds a drink.,The man is talking to two guards.,entailment
+80,A woman with a black purse and a red coat is sitting on a pillar of concrete.,The woman is sitting.,entailment
+81,"One man wearing a pink and blue striped shirt, work gloves, and holding a yellow hard hat.",A person in a striped shirt,entailment
+82,A barber in a sports themed barber shop waits for his next customer to arrive.,A barber in a sports barber shop waits eagerly for business.,neutral
+83,"Boy in backpack crossing the street, Other people, all Asian, are all in crosswalk walking towards the boy.",The boy is crossing a street on his way from somewhere.,neutral
+84,The cyclist rides on a wooded path.,The cyclist rides outdoors.,entailment
+85,a woman working in the storefront of a jewelry shop fixing the display shelf.,The woman is working in the jewelry shop.,entailment
+86,Two people play horseshoes.,Two people are playing.,entailment
+87,Two adult men in black t-shirt and loud tunics hold smoking torches in preparation for an act of entertainment or celebration in a forested environment.,Two men are in the forest.,entailment
+88,Several adults look on while a young girl plays in a ball pit.,A young girl is playing.,entailment
+89,A girl climbing a chain link fence.,The girl climbs a fence.,entailment
+90,A man biking down a tunnel.,A man is on a bike.,entailment
+91,"A smiling man with gray hair and glasses, dressed in black, is sitting in a chair with a music stand in front of him.",This man has poor eyesight.,neutral
+92,Three children are shooting guns in the woods.,Three children are shooting their guns.,entailment
+93,Four people wearing backpacks walking in a line along a mountain trail.,Four people are following the trail.,entailment
+94,Several people talk and drink beer while sitting around a picnic table.,Several people are drinking beer.,entailment
+95,A smiling girl slides down a purple slide feet first.,A girl happily uses the slide.,entailment
+96,A man in a purple and blue shirt and shorts is getting ready to hit a golf ball.,A man is wearing shorts.,entailment
+97,A man is performing for a group in front of a white house.,The man performed in front of a white house.,entailment
+98,A young man is playing a blue guitar.,A musician practices on his blue guitar.,entailment
+99,Two men help each other cut a sheet of plastic.,Two friends help each other by cutting a sheet of paper.,contradiction
+100,An old man in a blue shirt and white pants glowers by a glass door.,A man by a door.,entailment
+101,"A little girl drawing with chalk, on a chalkboard.",A little girl drawing on the board with chalk.,entailment
+102,a wet golden retriever is walking through a lake,A wet dog is in the water.,entailment
+103,A woman is sitting down doing some sort of craft work while another person operates a large wooden loom device in the background.,The woman is seated.,entailment
+104,People in chairs around a table,The people are seated.,entailment
+105,A performer plays an instrument for the audience.,The performer is playing music.,entailment
+106,A group of people wait to cross the street in new york,Some of the people are waiting.,entailment
+107,"Two distinguished older gentlemen stand outside a house, trees in background, both with white hair, the taller man having his arm about the other man's shoulder as they face the camera from behind their corrective lenses.",The older men are wearing glasses.,entailment
+108,A young woman dressed in black attaches bags full of flowers to a bicycle.,A woman has bags of flowers.,entailment
+109,"A man stands on a dock near several boats, while 2 other men are on one of the boats.",A man stands near some water.,entailment
+110,A bird is perched on a line of some sort attached to a pole.,A bird is relaxing on a line.,neutral
+111,A person is on a four wheeler kicking up a lot of dirt in a dune.,The person is in dirt.,entailment
+112,"A man wearing an oxford shirt, sunglasses, and a hat smirks.",A man wearing clothes.,entailment
+113,A group of people gathered at night watching an event.,A group of humans are looking at something.,entailment
+114,A man in a suit cheering in a library in front of children.,A man is cheering in a library.,entailment
+115,Security officer working outside.,A security officer might have clothes on.,neutral
+116,A man in a white and gray shirt looks on as a shirtless man with a mustache cleans fish on a pale green table.,A man with a mustache is handling fish.,entailment
+117,A young couple and many others out enjoying themselves at an outdoor street event.,A young couple are at an outdoor street event.,entailment
+118,Construction workers use cables to hang from the sides of buildings.,Construction workers put themselves in danger.,neutral
+119,A dark-haired man in a black uniform is speaking to a man wearing a black jacket and black helmet on a motorbike.,A man in a uniform is talking to another man.,entailment
+120,A woman wearing a red coat stands on a wood floor in front of several paintings while two girls sit on the floor at her feet.,Woman is in a museum while her children sit by her feet.,neutral
+121,a climber wearing a red headband is pulling himself up some gray rocks high above some green foliage.,A climber pulls himself up high.,entailment
+122,A woman is walking her dog along a snowy ground.,A woman is walking her dog.,entailment
+123,a boy in a blue uniform is standing next to a boy in red and a boy in yellow and they are holding baseball gloves.,The three boys are wearing different colored clothes.,entailment
+124,"While two students are jumping, others in a classroom are sitting or standing.",Some others are not jumping.,entailment
+125,A man alone crosscountry skis in the wilderness while wearing a huge backpack.,A man skis in the wilderness.,entailment
+126,A well dressed elderly woman standing in front of a bus decorated with images of purple flowers.,An elderly lady stands in front of a bus decorated with flowers.,entailment
+127,Two girls kissing a man with a black shirt and brown hair on the cheeks.,Two girls are kissing a man with brown hair on the cheeks.,entailment
+128,A large man is sitting in front of a fountain statue while talking on a phone.,The fountain is behind a man.,entailment
+129,a man puts his hands up while telling an amusing story to his friend with a beard.,The man is narrating the story.,entailment
+130,A man with a tattoo on his arm staring to the side with vehicles and buildings behind him.,A man is looking to the side.,entailment
+131,"A man wearing dark knee boots, a green cape, and a hat with two big feathers on the front is sitting by himself on a bench in front of a building with a blue and white patterned piece of wheeled luggage to his right while he rests both his hands on a walking stick.",A man is sitting next to luggage.,entailment
+132,A crowd of people in winter garb gather in the street against a backdrop of bare trees and snow.,It is cold and snowy in the outdoors.,entailment
+133,An Asian man walks a three-wheeled pedal card fully of white bags.,An Asian man has a lot of white bags in his cart.,entailment
+134,A couple about to kiss somewhere.,A couple are about to kiss.,entailment
+135,A person in an orange shirt reaching up.,A person is reaching up.,entailment
+136,A big dog catches a ball on his nose,A big dog is playing with a ball.,entailment
+137,An medical worker examines a young girl.,A health worker is evaluating a girl who is low in age.,entailment
+138,There is a man poking a long stick up towards the ceiling.,The man has a stick.,entailment
+139,A man with two small boys making a purchase from a woman.,The man with the little boys is buying something from a women.,entailment
+140,A woman standing in front of a large tank at an aquarium turns around to look at the photographer.,A woman looks at the photographer at the aquarium.,entailment
+141,A woman standing in front of a wall holding a can of Bud Light with her shirt tied into a semi-halter.,A woman is standing in front of the wall.,entailment
+142,A little boy with an orange backpack walks under a tree through the woods.,A boy walks through the woods.,entailment
+143,A group of people are gathered on a sidewalk in front of a store nearby a littered street.,A group of people are near a store.,entailment
+144,"A man with a blue, collared shirt sits in front of another man.",a man is sitting near another man,entailment
+145,"Four men in safety gear, one holding a camera, are standing on a platform.",There is a camera.,entailment
+146,Two men climbing on a wooden scaffold.,Two men are climbing.,entailment
+147,A group of children in costumes are on a stage with red curtains.,a group of children are on stage.,entailment
+148,A red truck is parked next to a burning blue building while a man in a green vest runs toward it.,The burning blue building has people running towards it.,entailment
+149,A man in a blue jogging suit is running on the sidewalk in front of a painting.,The man is running.,entailment
+150,A band performing at a local bar or club.,The band is performing at a venue.,entailment
+151,A group of people are sight seeing and taking pictures.,the group is sight seeing,entailment
+152,"A little boy with a shirt, shorts and socks on, standing on the beach.",A boy is near the water.,entailment
+153,"Five people standing on a stage, getting ready to perform, who are unrecognizable due to the lack of lighting.","At a performance, the audience can't recognize anyone as it is dark.",entailment
+154,A man with a cowboy hat and a gentleman with sunglasses on his head are seated next to each other.,The man has a cowboy hat on his head.,entailment
+155,Expert snowboard is trying a new trick.,The person is snowboarding.,entailment
+156,Expert snowboard is trying a new trick.,The person is snowboarding.,entailment
+157,A woman lowering ballast on a boat.,The woman is lowering the ballast.,entailment
+158,A small child is riding in a red wagon.,A younger person is being pulled in a wagon.,entailment
+159,A small child is riding in a red wagon.,A younger person is being pulled in a wagon.,entailment
+160,A group of people sitting around a table eating food.,People are at a table eating food.,entailment
+161,"A person dressed in a dress with flowers and a stuffed bee attached to it, is pushing a baby stroller down the street.",A person pushing a stroller down a street.,entailment
+162,"A woman wearing an elaborate array of feathers in her hair, a bead necklace, a medallion, and an aqua, brown, and olive-green dress and looks off to her left, smiling slightly.",A woman is dressed  very colorfully.,entailment
+163,"A man wearing a checkered shirt, cream suit and tennis shoes sits on a bench.",A man is sitting on a bench.,entailment
+164,Two cars are being driven in a car race.,Two cars compete in a race.,entailment
+165,A crowd walks about a square at night with smoke or fog drifting over them.,A group of people walk at night.,entailment
+166,"A lady is helping another woman work in a silver compartment, which is most likely related to nurse-work.",Two women are working.,entailment
+167,batter hits a baseball,A man in a baseball game makes contact with the ball.,neutral
+168,A group of children in African clothing.,The children wore african clothing.,entailment
+169,In this picture it appears that a man is falling off a bull while attempting to ride the animal.,the man tries riding a bull.,entailment
+170,"A woman is sitting outside at a table, using a knife to cut into a sandwich.",A woman is cutting a sandwich.,entailment
+171,A group of children playing with props,The child is playing with pretend toys.,entailment
+172,An old man in a pink polo looks through a telescope with a small child standing next to him while others stand with their telescopes in the background.,An old man in a pink polo looks through a telescope with a small child standing next to him,entailment
+173,A woman in a blue apron is holding a container of ice cream.,A woman is in an apron.,entailment
+174,"A woman is sitting in a chair, while a man is going through the sport utility vehicle.",The woman  is sitting in a chair.,entailment
+175,A black and white picture of a city street with a food vendor in the foreground.,The food vendor is selling food.,neutral
+176,"A group walking in the middle of a walkway with a green divider, and a woman is walking by herself off to the right.",The group is taking a walk.,entailment
+177,"A man, wearing a cap, is pushing a cart, on which large display boards are kept, on a road.",The person is pushing large display boards on a cart.,entailment
+178,A group of people in front of some tan colored tents from the american Parkinsons disease association.,A group shows up in front of tents from the American Parkinsons disease association.,entailment
+179,Two little boys are playing on stairs that have a carpet runner going down them.,Two little boys are playing.,entailment
+180,A man in a green shirt is getting his feet wet in front of a wall showing a closeup picture of a face.,The man is in front of a wall.,entailment
+181,A man wearing black pants and a helmet is riding a brown horse.,A man is wearing head protection.,entailment
+182,A girl in black pants doing exercises.,A girl trying to get fit by excercising.,neutral
+183,An Asian wearing a pastel print shirt and sunhat pushing his cart up the street.,An Asian man is walking in the sun.,entailment
+184,a woman in a brown dress looking at papers in front of a class.,A woman looking at papers in front of a class is not wearing a blue dress.,entailment
+185,Woman adjusting her eyeglasses.,Woman adjusting her glasses.,entailment
+186,A four piece band plays a song on a medium-size stage.,The band is playing music on a stage.,entailment
+187,A young boy in red leaping into sand at a playground.,A young boy jumps.,entailment
+188,A man and a Woman cutting dough.,Two people are cutting dough.,entailment
+189,A man in green pants and blue shirt pushing a cart.,A man is pushing a cart.,entailment
+190,"In an apparent classroom setting, a young man in a blue t-shirt has a book on his knee while a woman dressed in black next to him leans in to point out something in the book.",The man and woman are looking at the same book.,neutral
+191,Dog running with a purple toy in the snowy field.,A dog is running,entailment
+192,Dog running with a purple toy in the snowy field.,A dog is running,entailment
+193,A young ladies squatting at hillside sipping on a drink the other one with the white purse is talking pictures.,A group of people are on a hillside.,entailment
+194,Two people are participating in the sport fencing.,Two people are fencing.,entailment
+195,A man in a pinstriped suit walks down the street and does n't notice the quirky poster on his left.,A man is walking down the street,entailment
+196,A man talking into a microphone with a woman standing next to him.,The woman is next to the man with a microphone.,entailment
+197,Two brown and white dogs running on a grassy but brown fenced yard.,The dogs are limited by a fence.,entailment
+198,A small dog runs to catch a ball.,The dog is running.,entailment
+199,A small dog runs to catch a ball.,The dog is running.,entailment
+200,A police person is on a motorcycle on the side of a street.,A motorcycle has a police person on top of it.,entailment
+201,There is a woman in a white tank top and camouflage pants with a big black belt on a stage holding a microphone.,The woman on a stage is holding a microphone.,entailment
+202,Two gondola operators sit along a road in Italy.,The gondola operators are sitting along the road.,entailment
+203,"A middle-aged woman with red-hair, a white shirt, and a silver beaded necklace is holding a yellow cellphone against her ear while talking.",The red haired woman was talked to someone.,entailment
+204,a dog jumps over the pole.,A dog jumps over a pole.,entailment
+205,a dog jumps over the pole.,A dog jumps over a pole.,entailment
+206,A boy posing on the soccer field.,The boy is posing.,entailment
+207,A man in a suit cheering in a library in front of children.,A young male is a not at a gathering.,contradiction
+208,A four piece band plays a song on a medium-size stage.,A four piece band is not on a small-size stage.,entailment
+209,An elderly woman with a tan nun uniform on and glasses is taking a picture with her camera.,A woman is capturing a moment using technology.,entailment
+210,Expert snowboard is trying a new trick.,The person is performing tricks on the snow.,entailment
+211,Expert snowboard is trying a new trick.,The person is performing tricks on the snow.,entailment
+212,A black and white picture of a city street with a food vendor in the foreground.,The picture has a food vendor.,entailment
+213,A boy is riding down the road between two cows.,A two cows are on the road.,entailment
+214,A man touching a hanging strand of lamps.,A man has a hand extended.,entailment
+215,A woman with a black purse and a red coat is sitting on a pillar of concrete.,The woman has taken a seat.,entailment

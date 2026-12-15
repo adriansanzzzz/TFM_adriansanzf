@@ -1,0 +1,596 @@
+idx,metodo,premise,hypothesis,generated_ce,generated_ce_raw,cf,estado,racionales
+0,sce_rationale,The little boy in jean shorts kicks the soccer ball.,A little boy is playing soccer.,A little girl is playing soccer.,ALTERED HYPOTHESIS: A little girl is playing soccer.,A little boy is playing cricket.,generado,"RATIONALES:
+A little boy
+is playing soccer"
+1,sce_rationale,Friends running a race hand in hand.,The people running hand and hand are friends.,The people running hand and hand are enemies.,ALTERED HYPOTHESIS: The people running hand and hand are enemies.,The people running hand and hand aren't friends.,generado,"RATIONALES:
+The people 
+running 
+are"
+4,sce_rationale,A construction man appears to be staring at a device.,A man looks at a piece of technology.,A man looks at a piece of art.,ALTERED HYPOTHESIS: A man looks at a piece of art.,A woman looks at something in her hands.,generado,"RATIONALES:
+A
+man
+looks
+at
+a
+piece
+of
+technology"
+5,sce_rationale,An Indian man standing on the bank of a river.,He is near the river.,He is far from the river.,ALTERED HYPOTHESIS: He is far from the river.,He is swimming in the river.,generado,"RATIONALES:
+near
+river"
+7,sce_rationale,A single file line of children walk in front of a building.,Children in a line walk in front of a building.,Children in a line walk behind a building.,ALTERED HYPOTHESIS: Children in a line walk behind a building.,Children in a line walk behind a building.,generado,"RATIONALES:
+- in
+- a line
+- walk"
+8,sce_rationale,A man is standing in coconuts while trying to open one.,A man attempts to open a coconut while standing in them.,A man is standing in coconuts and attempting to open a coconut while sitting.,ALTERED HYPOTHESIS: A man is standing in coconuts and attempting to open a coconut while sitting.,A sad man is standing in clams while trying to open one.,generado,"RATIONALES:
+A man
+is standing
+in coconuts
+while
+trying to open one
+one"
+17,sce_rationale,Four black teenagers are playing basketball inside a gymnasium while another one watches.,Four teenagers are playing a basketball game.,Four teenagers are playing a tennis game.,ALTERED HYPOTHESIS: Four teenagers are playing a tennis game.,Five teenagers are playing a basketball game.,generado,"RATIONALES:
+Four 
+teenagers 
+are 
+playing 
+a 
+basketball"
+18,sce_rationale,People laying in massage chairs,People in chairs.,People in beds.,ALTERED HYPOTHESIS: People in beds.,People lifting chairs.,generado,"RATIONALES:
+in
+chairs"
+19,sce_rationale,Two men are standing in front of musical mixing equipment.,There are people by musical equipment.,"There are people by musical equipment, but they are not men.","ALTERED HYPOTHESIS: There are people by musical equipment, but they are not men.",There are people indoors sitting.,generado,"RATIONALES:
+There
+are
+people
+by"
+21,sce_rationale,Boy standing in line in a grocery store with his items on the conveyor belt.,The boy is in line.,The boy is not in line.,ALTERED HYPOTHESIS: The boy is not in line.,The boy is buying dvds.,generado,"RATIONALES:
+The
+is
+in"
+23,sce_rationale,Two people are walking down the street holding hands in the fall.,A couple of people holding hands.,Two people are walking down the street holding hands in the summer.,ALTERED HYPOTHESIS: Two people are walking down the street holding hands in the summer.,A person alone in the fall.,generado,"RATIONALES:
+Two
+people
+holding hands"
+27,sce_rationale,"Two young girls are playing large stringed instruments behind music stands, with a window in the background.",The girls are practicing their music in front of a window.,The girls are practicing their music in front of a mirror.,ALTERED HYPOTHESIS: The girls are practicing their music in front of a mirror.,The girls are practicing their music in a room with no windows.,generado,"RATIONALES:
+Two
+young
+girls
+are
+practicing
+their
+music
+in
+front
+of
+a
+window"
+33,sce_rationale,A man in swimming trunks kicking a ball at the beach.,A man wearing swimming trunks kicks a ball.,A man wearing swimming trunks is playing chess.,ALTERED HYPOTHESIS: A man wearing swimming trunks is playing chess.,A man wearing swimming trunks kicks a can.,generado,"RATIONALES:
+- A man
+- wearing
+- swimming trunks
+- kicks
+- a ball"
+35,sce_rationale,"Four men wearing orange jackets and red hats, walking near a wavy trimmed bush.",The four men are in jackets.,The four men are in blue jackets.,ALTERED HYPOTHESIS: The four men are in blue jackets.,The four women are in jackets to help clear out the road.,generado,"RATIONALES:
+The four men are in jackets.
+Four men wearing orange jackets"
+38,sce_rationale,A man in a blue jacket riding a bike,A man wearing blue is on a bike.,A man wearing blue is in a car.,ALTERED HYPOTHESIS: A man wearing blue is in a car.,A man wearing a red jacket is on his bike.,generado,"RATIONALES:
+- A
+- man
+- wearing
+- blue
+- is"
+40,sce_rationale,A young child is jumping into the arms of a woman wearing a black swimming suit while in a pool.,Woman catching a child in a pool.,Woman pushing a child into a pool.,ALTERED HYPOTHESIS: Woman pushing a child into a pool.,Woman in white catching a young child in a pool.,generado,"RATIONALES:
+Woman
+catching
+in a pool"
+42,sce_rationale,Two dogs biting each other playfully while jumping,Two dogs are playing.,Two dogs are fighting.,ALTERED HYPOTHESIS: Two dogs are fighting.,Three dogs are playing outdoors.,generado,"RATIONALES:
+Two
+are
+playing"
+43,sce_rationale,Four guys with guns and army gear.,The four guys have weapons.,The four guys have no weapons.,ALTERED HYPOTHESIS: The four guys have no weapons.,The four guys only have army gear.,generado,"RATIONALES:
+Four
+guns
+and
+weapons"
+44,sce_rationale,Seven people are riding bikes on a sandy track.,People are riding bikes on a track.,People are riding cars on a track.,ALTERED HYPOTHESIS: People are riding cars on a track.,People are walking on a sandy track.,generado,"RATIONALES:
+People
+are
+riding
+bikes
+on
+a
+track"
+48,sce_rationale,A man carries his belongings on a wheeled carrier in front of a back drop of graffiti.,The man owns a wheeled carrier.,The man owns a wheeled carrier that is not used for carrying belongings.,ALTERED HYPOTHESIS: The man owns a wheeled carrier that is not used for carrying belongings.,The man has no belongings.,generado,"RATIONALES:
+The man 
+carries 
+his belongings 
+on a wheeled carrier"
+50,sce_rationale,A man in red and black about to strike a tennis ball.,A man is playing tennis.,A man is playing chess.,ALTERED HYPOTHESIS: A man is playing chess.,A man is playing baseball.,generado,"RATIONALES:
+A
+man
+is
+playing
+tennis"
+51,sce_rationale,This is a man in a photo booth.,Someone in a photo booth.,This is a woman in a photo booth.,ALTERED HYPOTHESIS: This is a woman in a photo booth.,An alien in a photo booth at a carnival.,generado,"RATIONALES:
+Someone 
+in 
+a photo booth"
+52,sce_rationale,This is a man in a photo booth.,Someone in a photo booth.,This is a woman in a photo booth.,ALTERED HYPOTHESIS: This is a woman in a photo booth.,A lady is in a photo booth.,generado,"RATIONALES:
+Someone 
+in 
+a photo booth"
+53,sce_rationale,"A girl in a green knit cap stands ready to push a sled, with a little boy behind her.",A girl in green is with a sled and a little boy.,A girl in green is with a sled and a little girl.,ALTERED HYPOTHESIS: A girl in green is with a sled and a little girl.,A boy in green is with a sled and another little boy.,generado,"RATIONALES:
+A girl in green
+is with a sled
+and a little boy"
+54,sce_rationale,A man on a bicycle stops for a rest with his leashed dogs.,The dogs are leashed.,The dogs are unleashed.,ALTERED HYPOTHESIS: The dogs are unleashed.,The man is on a motorcycle.,generado,"RATIONALES:
+leashed 
+dogs"
+56,sce_rationale,Little kids enjoy sprinklers by running through them outdoors.,Children are enjoying sprinklers.,Children are not enjoying sprinklers.,ALTERED HYPOTHESIS: Children are not enjoying sprinklers.,Children hate the sprinklers.,generado,"RATIONALES:
+enjoying
+sprinklers"
+57,sce_rationale,Two teenagers in green and brown coats pose for a picture while out shopping.,The two teenagers are shopping.,The two teenagers are in a library.,ALTERED HYPOTHESIS: The two teenagers are in a library.,The two teenagers are denying to pose.,generado,"RATIONALES:
+The two teenagers are engaged in an activity that typically occurs in a public place where goods are sold.
+The two teenagers are out.
+The two teenagers are in a location where shopping is possible."
+58,sce_rationale,"Two young men sitting at the end of a long table eating; there are 3 plates full of food, two glasses with a yellow colored drink and a small orange case on the table.",A small orange case is on the table.,A small orange case is not on the table.,ALTERED HYPOTHESIS: A small orange case is not on the table.,A small light blue case is on the table.,generado,"RATIONALES:
+A small orange case
+on the table"
+59,sce_rationale,"Two young men sitting at the end of a long table eating; there are 3 plates full of food, two glasses with a yellow colored drink and a small orange case on the table.",A small orange case is on the table.,A small orange case is not on the table.,ALTERED HYPOTHESIS: A small orange case is not on the table.,A small orange case is on the floor.,generado,"RATIONALES:
+A small orange case
+on the table"
+60,sce_rationale,Several men dressed in Renaissance outfits.,Humans in outfits,Several women dressed in Renaissance outfits.,ALTERED HYPOTHESIS: Several women dressed in Renaissance outfits.,Dogs in outfits,generado,"RATIONALES:
+Humans
+in
+outfits"
+61,sce_rationale,"A little girl wearing a pink, yellow and white bathing suit, gets wet from a splash of water.",A girl gets wet from a splash of water.,A girl gets dry from a splash of water.,ALTERED HYPOTHESIS: A girl gets dry from a splash of water.,A girl remains dry even from a splash of water by her brother.,generado,"RATIONALES:
+A girl
+gets wet from a splash of water"
+62,sce_rationale,A man sits on a bench beside his bike while viewing the scenery around him overlooking a busy city.,The man sits on a bench with his bike.,The man sits on a bench with his car.,ALTERED HYPOTHESIS: The man sits on a bench with his car.,The man is tired from riding his scooter,generado,"RATIONALES:
+The man sits on a bench
+beside his bike
+while viewing the scenery around him overlooking a busy city"
+63,sce_rationale,Two women eating lunch in a cafe smile at the photographer.,The ladies are eating at a cafe.,The ladies are eating at a library.,ALTERED HYPOTHESIS: The ladies are eating at a library.,Two women are walking down the street.,generado,"RATIONALES:
+The ladies
+eating at a cafe"
+64,sce_rationale,A young dark-haired woman crouches on the banks of a river while washing dishes.,A woman washes dishes in the river.,A woman dries dishes on the riverbank.,ALTERED HYPOTHESIS: A woman dries dishes on the riverbank.,A woman washes clothes in the river.,generado,"RATIONALES:
+A woman
+washes dishes
+in the river"
+65,sce_rationale,A goalie tries to catch a ball during a soccer game.,a player is trying to catch the ball.,a player is trying to throw the ball.,ALTERED HYPOTHESIS: a player is trying to throw the ball.,a goalie is trying to kick the game tying ball.,generado,"RATIONALES:
+a
+player
+trying
+to
+catch
+the
+ball"
+66,sce_rationale,A young boy and his dog play at the edge of a public beach.,the kid plays with his dog,the kid plays with his dog but the dog is a cat.,ALTERED HYPOTHESIS: the kid plays with his dog but the dog is a cat.,the kid plays with his dog at the restaurant on a saturday,generado,"RATIONALES:
+the kid 
+plays 
+with his dog"
+67,sce_rationale,A cyclists rides up a hill amid cheering bystanders.,The cyclist is riding uphill.,The cyclist is riding downhill.,ALTERED HYPOTHESIS: The cyclist is riding downhill.,The runner is in a bicycle race.,generado,"RATIONALES:
+up
+a hill
+amid cheering bystanders"
+68,sce_rationale,A man is navigating a boat.,A man is steering a boat.,"A man is steering a boat, but he is not in it.","ALTERED HYPOTHESIS: A man is steering a boat, but he is not in it.",A woman is steering a large yacht down the lake.,generado,"RATIONALES:
+man
+navigating
+boat"
+69,sce_rationale,An elderly man sleeping in a outdoor chair while another woman sits next to him.,An old man rests in a chair outside.,An old man sleeps in a bed inside.,ALTERED HYPOTHESIS: An old man sleeps in a bed inside.,A lady sits next to a man that is wide awake.,generado,"RATIONALES:
+An
+old
+man
+rests
+in
+a
+chair
+outside"
+70,sce_rationale,A man takes a nap on the sidewalk in a busy city.,A man sleeping.,A man is awake.,ALTERED HYPOTHESIS: A man is awake.,A man sleeping on an airplane.,generado,"RATIONALES:
+A
+man
+sleeping"
+71,sce_rationale,A man wearing yellow sneakers and a black vest is on a water board and hangs onto a waterski line that appears to be towed by a boat.,A man in yellow sneakers is at a body of water.,A man in yellow sneakers is at a body of water and is not being pulled by a boat.,ALTERED HYPOTHESIS: A man in yellow sneakers is at a body of water and is not being pulled by a boat.,The waterski line is not being used by anyone.,generado,"RATIONALES:
+A man in yellow sneakers
+is at a body of water"
+72,sce_rationale,a group of people riding bikes in a marathon as people line the street.,People are riding bikes.,People are riding cars.,ALTERED HYPOTHESIS: People are riding cars.,There are no people there.,generado,"RATIONALES:
+riding
+bikes"
+73,sce_rationale,A man in blue clothing carries a yellow bucket while walking in the water near a pelican.,A man with a bucket in the water.,A man with a bucket in the desert.,ALTERED HYPOTHESIS: A man with a bucket in the desert.,A man with a bucket is catching fish in the grass.,generado,"RATIONALES:
+A man
+with a bucket
+in the water"
+74,sce_rationale,Man plays electronic drum set in band.,The man is drummer in the band.,The man is a singer in the band.,ALTERED HYPOTHESIS: The man is a singer in the band.,The man is watching the band.,generado,"RATIONALES:
+man
+plays
+electronic drum set
+drummer"
+75,sce_rationale,Flaming are shooting from the rear of a race car.,Flames are shooting from the race car.,Flames are shooting from the front of a race car.,ALTERED HYPOTHESIS: Flames are shooting from the front of a race car.,Flames are shooting from the front of a race car as it takes off.,generado,"RATIONALES:
+- The
+- race
+- car"
+77,sce_rationale,Two people are sitting under a tent while another stands.,Two people sitting under a tent while another is standing.,Two people are standing under a tent while another is sitting.,ALTERED HYPOTHESIS: Two people are standing under a tent while another is sitting.,People standing under a tent while the other sits.,generado,"RATIONALES:
+Two people are sitting under a tent
+while
+another
+stands"
+79,sce_rationale,A man talks to two guards as he holds a drink.,The man is talking to two guards.,The man is talking to one guard.,ALTERED HYPOTHESIS: The man is talking to one guard.,The man is talking to a drink.,generado,"RATIONALES:
+The man
+two guards
+he holds a drink"
+80,sce_rationale,A woman with a black purse and a red coat is sitting on a pillar of concrete.,The woman is sitting.,The woman is standing.,ALTERED HYPOTHESIS: The woman is standing.,The man is waiting for his boyfriend at the local bus stop.,generado,"RATIONALES:
+The woman is sitting on a pillar of concrete.
+The woman is sitting."
+84,sce_rationale,The cyclist rides on a wooded path.,The cyclist rides outdoors.,The cyclist rides indoors.,ALTERED HYPOTHESIS: The cyclist rides indoors.,The cyclist rides on a stationary bicycle in the gym.,generado,"RATIONALES:
+outdoors
+rides"
+85,sce_rationale,a woman working in the storefront of a jewelry shop fixing the display shelf.,The woman is working in the jewelry shop.,The woman is working in the bookstore.,ALTERED HYPOTHESIS: The woman is working in the bookstore.,The woman is dreaming of a modeling career while working in the sports shop.,generado,"RATIONALES:
+The
+working in the storefront of a jewelry shop
+fixing the display shelf"
+88,sce_rationale,Several adults look on while a young girl plays in a ball pit.,A young girl is playing.,A young girl is not playing.,ALTERED HYPOTHESIS: A young girl is not playing.,A young girl is playing in a stadium.,generado,"RATIONALES:
+young
+girl
+playing"
+89,sce_rationale,A girl climbing a chain link fence.,The girl climbs a fence.,The girl descends a fence.,ALTERED HYPOTHESIS: The girl descends a fence.,The girl climbs the wall to get to school.,generado,"RATIONALES:
+climbing
+a fence
+The girl"
+90,sce_rationale,A man biking down a tunnel.,A man is on a bike.,A man is on a skateboard.,ALTERED HYPOTHESIS: A man is on a skateboard.,A man is driving a car.,generado,"RATIONALES:
+man
+biking
+on a bike"
+92,sce_rationale,Three children are shooting guns in the woods.,Three children are shooting their guns.,"Three children are shooting their guns, but not in the woods.","ALTERED HYPOTHESIS: Three children are shooting their guns, but not in the woods.",Three children are shooting a deer with a bow and arrow.,generado,"RATIONALES:
+Three
+children
+are
+shooting
+their"
+93,sce_rationale,Four people wearing backpacks walking in a line along a mountain trail.,Four people are following the trail.,"Four people are following the trail, but they are not wearing backpacks.","ALTERED HYPOTHESIS: Four people are following the trail, but they are not wearing backpacks.",Four people are sprinting up the trail.,generado,"RATIONALES:
+Four people
+are
+following
+the trail"
+94,sce_rationale,Several people talk and drink beer while sitting around a picnic table.,Several people are drinking beer.,Several people are drinking water.,ALTERED HYPOTHESIS: Several people are drinking water.,Several people are drinking beer inside.,generado,"RATIONALES:
+several
+people
+are
+drinking
+beer"
+95,sce_rationale,A smiling girl slides down a purple slide feet first.,A girl happily uses the slide.,A girl unhappily uses the slide.,ALTERED HYPOTHESIS: A girl unhappily uses the slide.,A boy happily uses the equipment at a playground.,generado,"RATIONALES:
+A girl
+happily
+uses the slide"
+96,sce_rationale,A man in a purple and blue shirt and shorts is getting ready to hit a golf ball.,A man is wearing shorts.,A man is wearing a skirt.,ALTERED HYPOTHESIS: A man is wearing a skirt.,A man is wearing a kilt.,generado,"RATIONALES:
+A man
+is wearing"
+101,sce_rationale,"A little girl drawing with chalk, on a chalkboard.",A little girl drawing on the board with chalk.,A little girl drawing on the board with a piece of chalk.,ALTERED HYPOTHESIS: A little girl drawing on the board with a piece of chalk.,A little girl is drawing on the board with permanent marker.,generado,"RATIONALES:
+- on
+- the
+- board
+- with"
+102,sce_rationale,a wet golden retriever is walking through a lake,A wet dog is in the water.,A dry dog is in the water.,ALTERED HYPOTHESIS: A dry dog is in the water.,A wet dog is walking next to the lake.,generado,"RATIONALES:
+- a wet golden retriever 
+- is walking through a lake 
+- in the water"
+103,sce_rationale,A woman is sitting down doing some sort of craft work while another person operates a large wooden loom device in the background.,The woman is seated.,The woman is standing.,ALTERED HYPOTHESIS: The woman is standing.,The woman is standing on a stool.,generado,"RATIONALES:
+The woman is 
+seated"
+104,sce_rationale,People in chairs around a table,The people are seated.,The people are standing.,ALTERED HYPOTHESIS: The people are standing.,The people are eating chairs.,generado,"RATIONALES:
+around a table
+chairs"
+105,sce_rationale,A performer plays an instrument for the audience.,The performer is playing music.,The performer is singing.,ALTERED HYPOTHESIS: The performer is singing.,The performer is sleeping.,generado,"RATIONALES:
+The
+playing
+music"
+106,sce_rationale,A group of people wait to cross the street in new york,Some of the people are waiting.,Some of the people are not waiting.,ALTERED HYPOTHESIS: Some of the people are not waiting.,People are crossing the street.,generado,"RATIONALES:
+Some
+are"
+107,sce_rationale,"Two distinguished older gentlemen stand outside a house, trees in background, both with white hair, the taller man having his arm about the other man's shoulder as they face the camera from behind their corrective lenses.",The older men are wearing glasses.,The older men are wearing contact lenses.,ALTERED HYPOTHESIS: The older men are wearing contact lenses.,The older are wearing no glasses.,generado,"RATIONALES:
+corrective lenses
+glasses"
+108,sce_rationale,A young woman dressed in black attaches bags full of flowers to a bicycle.,A woman has bags of flowers.,A woman has bags of poisonous flowers.,ALTERED HYPOTHESIS: A woman has bags of poisonous flowers.,A man has bags of flowers.,generado,"RATIONALES:
+has
+bags
+of
+flowers"
+109,sce_rationale,"A man stands on a dock near several boats, while 2 other men are on one of the boats.",A man stands near some water.,A man stands near some fire.,ALTERED HYPOTHESIS: A man stands near some fire.,A man is in a stadium.,generado,"RATIONALES:
+near
+water"
+111,sce_rationale,A person is on a four wheeler kicking up a lot of dirt in a dune.,The person is in dirt.,The person is on a four wheeler and is not in dirt.,ALTERED HYPOTHESIS: The person is on a four wheeler and is not in dirt.,The person is on a train.,generado,"RATIONALES:
+The person is on a four wheeler
+kicking up a lot of dirt
+in a dune"
+112,sce_rationale,"A man wearing an oxford shirt, sunglasses, and a hat smirks.",A man wearing clothes.,A man wearing clothes is a woman.,ALTERED HYPOTHESIS: A man wearing clothes is a woman.,A man wearing nothing.,generado,"RATIONALES:
+A man
+wearing
+clothes"
+114,sce_rationale,A man in a suit cheering in a library in front of children.,A man is cheering in a library.,A man is booing in a library.,ALTERED HYPOTHESIS: A man is booing in a library.,A woman is cheering in a library.,generado,"RATIONALES:
+A man
+is cheering
+in a library"
+116,sce_rationale,A man in a white and gray shirt looks on as a shirtless man with a mustache cleans fish on a pale green table.,A man with a mustache is handling fish.,A man with a mustache is handling a piano.,ALTERED HYPOTHESIS: A man with a mustache is handling a piano.,The man with a mustache is wearing an apron.,generado,"RATIONALES:
+A man with a mustache
+is handling fish"
+117,sce_rationale,A young couple and many others out enjoying themselves at an outdoor street event.,A young couple are at an outdoor street event.,A young couple are at an indoor street event.,ALTERED HYPOTHESIS: A young couple are at an indoor street event.,A young couple are at an indoor street event.,generado,"RATIONALES:
+young couple
+at an outdoor street event"
+119,sce_rationale,A dark-haired man in a black uniform is speaking to a man wearing a black jacket and black helmet on a motorbike.,A man in a uniform is talking to another man.,A man in a uniform is talking to a woman.,ALTERED HYPOTHESIS: A man in a uniform is talking to a woman.,A man in a uniform is talking to a woman.,generado,"RATIONALES:
+A man in a uniform
+is talking to another man"
+121,sce_rationale,a climber wearing a red headband is pulling himself up some gray rocks high above some green foliage.,A climber pulls himself up high.,A climber is being pulled up high.,ALTERED HYPOTHESIS: A climber is being pulled up high.,A climber pulls himself down 5000 feet up over a forest,generado,"RATIONALES:
+A
+climber
+pulls
+himself
+up
+high"
+122,sce_rationale,A woman is walking her dog along a snowy ground.,A woman is walking her dog.,A man is walking his dog.,ALTERED HYPOTHESIS: A man is walking his dog.,A woman is trying to get her dog to go to the bathroom after it has rained.,generado,"RATIONALES:
+A woman
+is walking her dog
+along a snowy ground"
+123,sce_rationale,a boy in a blue uniform is standing next to a boy in red and a boy in yellow and they are holding baseball gloves.,The three boys are wearing different colored clothes.,The three boys are wearing the same colored clothes.,ALTERED HYPOTHESIS: The three boys are wearing the same colored clothes.,The three boys are wearing identical team uniforms.,generado,"RATIONALES:
+The three boys are wearing different colored clothes.
+different colored clothes"
+124,sce_rationale,"While two students are jumping, others in a classroom are sitting or standing.",Some others are not jumping.,"While two students are jumping, others in a classroom are standing.","ALTERED HYPOTHESIS: While two students are jumping, others in a classroom are standing.",No students are moving.,generado,"RATIONALES:
+While
+two students are jumping
+others"
+129,sce_rationale,a man puts his hands up while telling an amusing story to his friend with a beard.,The man is narrating the story.,The man is singing a song.,ALTERED HYPOTHESIS: The man is singing a song.,The woman is narrating the story.,generado,"RATIONALES:
+The man is narrating the story.
+The man puts his hands up while telling an amusing story to his friend with a beard.
+telling an amusing story to his friend with a beard"
+130,sce_rationale,A man with a tattoo on his arm staring to the side with vehicles and buildings behind him.,A man is looking to the side.,A man is looking away.,ALTERED HYPOTHESIS: A man is looking away.,"A man has pale, bare skin.",generado,"RATIONALES:
+A man 
+is looking 
+to the side"
+131,sce_rationale,"A man wearing dark knee boots, a green cape, and a hat with two big feathers on the front is sitting by himself on a bench in front of a building with a blue and white patterned piece of wheeled luggage to his right while he rests both his hands on a walking stick.",A man is sitting next to luggage.,A man is standing next to luggage.,ALTERED HYPOTHESIS: A man is standing next to luggage.,A man is standing by himself next to a luggage at Mardi Gras.,generado,"RATIONALES:
+A man is sitting
+next to luggage"
+132,sce_rationale,A crowd of people in winter garb gather in the street against a backdrop of bare trees and snow.,It is cold and snowy in the outdoors.,It is warm and snowy in the outdoors.,ALTERED HYPOTHESIS: It is warm and snowy in the outdoors.,It is cold and snowy in Florida.,generado,"RATIONALES:
+- It
+- cold
+- snowy"
+133,sce_rationale,An Asian man walks a three-wheeled pedal card fully of white bags.,An Asian man has a lot of white bags in his cart.,An Asian man has a lot of white bags in his three-wheeled pedal cart.,ALTERED HYPOTHESIS: An Asian man has a lot of white bags in his three-wheeled pedal cart.,An Asian man walks with an empty cart.,generado,"RATIONALES:
+has
+a lot of
+his cart"
+134,sce_rationale,A couple about to kiss somewhere.,A couple are about to kiss.,A couple are kissing.,ALTERED HYPOTHESIS: A couple are kissing.,A couple are jumping on new years eve as the ball drops.,generado,"RATIONALES:
+about to kiss 
+somewhere"
+135,sce_rationale,A person in an orange shirt reaching up.,A person is reaching up.,A person is sitting down.,ALTERED HYPOTHESIS: A person is sitting down.,A person is reaching down to grab something.,generado,"RATIONALES:
+A person
+is reaching up"
+136,sce_rationale,A big dog catches a ball on his nose,A big dog is playing with a ball.,A big dog is playing with a cat.,ALTERED HYPOTHESIS: A big dog is playing with a cat.,A small dog is playing with a ball.,generado,"RATIONALES:
+- big dog
+- is playing with a ball"
+137,sce_rationale,An medical worker examines a young girl.,A health worker is evaluating a girl who is low in age.,An engineer is evaluating a girl who is low in age.,ALTERED HYPOTHESIS: An engineer is evaluating a girl who is low in age.,A health worker is evaluating an old man on his sickness.,generado,"RATIONALES:
+A health worker
+is evaluating
+a girl"
+138,sce_rationale,There is a man poking a long stick up towards the ceiling.,The man has a stick.,The man has a rock.,ALTERED HYPOTHESIS: The man has a rock.,The man has no stick.,generado,"RATIONALES:
+The man
+has a stick"
+139,sce_rationale,A man with two small boys making a purchase from a woman.,The man with the little boys is buying something from a women.,The man with the little boys is selling something to a woman.,ALTERED HYPOTHESIS: The man with the little boys is selling something to a woman.,The man with the little boys is buying a gift from the man's store.,generado,"RATIONALES:
+The man with the little boys
+is buying something
+from a woman"
+142,sce_rationale,A little boy with an orange backpack walks under a tree through the woods.,A boy walks through the woods.,A girl walks through the woods.,ALTERED HYPOTHESIS: A girl walks through the woods.,A boy walks on the sidewalks.,generado,"RATIONALES:
+A boy
+walks
+through the woods"
+143,sce_rationale,A group of people are gathered on a sidewalk in front of a store nearby a littered street.,A group of people are near a store.,A group of people are gathered on a clean street near a store.,ALTERED HYPOTHESIS: A group of people are gathered on a clean street near a store.,A group of people are near a littered store.,generado,"RATIONALES:
+A group of people
+are gathered
+nearby a littered street"
+145,sce_rationale,"Four men in safety gear, one holding a camera, are standing on a platform.",There is a camera.,"There is a camera, but it is not being held by anyone.","ALTERED HYPOTHESIS: There is a camera, but it is not being held by anyone.",No one is wearing safety gear.,generado,"RATIONALES:
+Four men in safety gear, one holding a camera
+one holding a camera"
+148,sce_rationale,A red truck is parked next to a burning blue building while a man in a green vest runs toward it.,The burning blue building has people running towards it.,The burning blue building has people running away from it.,ALTERED HYPOTHESIS: The burning blue building has people running away from it.,The burning blue building sees no one running towards it.,generado,"RATIONALES:
+- The
+- The
+- people"
+149,sce_rationale,A man in a blue jogging suit is running on the sidewalk in front of a painting.,The man is running.,The man is walking.,ALTERED HYPOTHESIS: The man is walking.,The man is flying.,generado,"RATIONALES:
+The man is running.
+running"
+151,sce_rationale,A group of people are sight seeing and taking pictures.,the group is sight seeing,the group is taking pictures,ALTERED HYPOTHESIS: the group is taking pictures,the group is blind,generado,"RATIONALES:
+sight seeing
+taking pictures"
+152,sce_rationale,"A little boy with a shirt, shorts and socks on, standing on the beach.",A boy is near the water.,A boy is in a desert.,ALTERED HYPOTHESIS: A boy is in a desert.,A boy is watching indoor skating.,generado,"RATIONALES:
+near
+water"
+153,sce_rationale,"Five people standing on a stage, getting ready to perform, who are unrecognizable due to the lack of lighting.","At a performance, the audience can't recognize anyone as it is dark.","At a performance, the audience can recognize everyone as it is bright.","ALTERED HYPOTHESIS: At a performance, the audience can recognize everyone as it is bright.","At a performance, the audience can recognize the performers even when it is dark",generado,"RATIONALES:
+At
+a
+performance
+the
+audience
+can't
+recognize
+anyone
+as
+it
+is
+dark"
+154,sce_rationale,A man with a cowboy hat and a gentleman with sunglasses on his head are seated next to each other.,The man has a cowboy hat on his head.,The man has a cowboy hat on his head but is not wearing sunglasses.,ALTERED HYPOTHESIS: The man has a cowboy hat on his head but is not wearing sunglasses.,The man has a baseball cap on.,generado,"RATIONALES:
+A man with a cowboy hat and a gentleman with sunglasses on his head are seated next to each other.
+The man"
+155,sce_rationale,Expert snowboard is trying a new trick.,The person is snowboarding.,The person is playing tennis.,ALTERED HYPOTHESIS: The person is playing tennis.,The person is swimming in a pool.,generado,"RATIONALES:
+The person
+is snowboarding"
+156,sce_rationale,Expert snowboard is trying a new trick.,The person is snowboarding.,The person is playing tennis.,ALTERED HYPOTHESIS: The person is playing tennis.,The person is snowboarding on top of a wave.,generado,"RATIONALES:
+The person
+is snowboarding"
+157,sce_rationale,A woman lowering ballast on a boat.,The woman is lowering the ballast.,The woman is raising the ballast.,ALTERED HYPOTHESIS: The woman is raising the ballast.,The man is lowering the ballast.,generado,"RATIONALES:
+The
+lowering
+ballast"
+160,sce_rationale,A group of people sitting around a table eating food.,People are at a table eating food.,People are at a table eating dessert.,ALTERED HYPOTHESIS: People are at a table eating dessert.,People are at a table eating Christmas trees.,generado,"RATIONALES:
+People
+at a table
+eating food"
+162,sce_rationale,"A woman wearing an elaborate array of feathers in her hair, a bead necklace, a medallion, and an aqua, brown, and olive-green dress and looks off to her left, smiling slightly.",A woman is dressed  very colorfully.,A woman is dressed very drably.,ALTERED HYPOTHESIS: A woman is dressed very drably.,A woman sits with her eyes closed.,generado,"RATIONALES:
+- A woman 
+- is dressed 
+- very colorfully"
+163,sce_rationale,"A man wearing a checkered shirt, cream suit and tennis shoes sits on a bench.",A man is sitting on a bench.,A man is standing on a bench.,ALTERED HYPOTHESIS: A man is standing on a bench.,A woman is sitting on a bench.,generado,"RATIONALES:
+A man
+is sitting on a bench"
+164,sce_rationale,Two cars are being driven in a car race.,Two cars compete in a race.,Two cars compete in a beauty contest.,ALTERED HYPOTHESIS: Two cars compete in a beauty contest.,One car competes in a race.,generado,"RATIONALES:
+Two
+cars
+being
+driven
+in
+a
+car
+race"
+168,sce_rationale,A group of children in African clothing.,The children wore african clothing.,children wore European clothing.,ALTERED HYPOTHESISThe children wore European clothing.,The children wore  green american clothing.,generado,"RATIONALES:
+The
+wore
+african"
+169,sce_rationale,In this picture it appears that a man is falling off a bull while attempting to ride the animal.,the man tries riding a bull.,the man tries riding a bull and does not fall off.,ALTERED HYPOTHESIS: the man tries riding a bull and does not fall off.,The man is racing cars.,generado,"RATIONALES:
+the
+man
+tries
+riding"
+170,sce_rationale,"A woman is sitting outside at a table, using a knife to cut into a sandwich.",A woman is cutting a sandwich.,A woman is using a knife to make a cake.,ALTERED HYPOTHESIS: A woman is using a knife to make a cake.,A woman is cutting a pizza.,generado,"RATIONALES:
+A woman
+is cutting
+a sandwich"
+172,sce_rationale,An old man in a pink polo looks through a telescope with a small child standing next to him while others stand with their telescopes in the background.,An old man in a pink polo looks through a telescope with a small child standing next to him,An old man in a pink polo looks through a telescope with a large child standing next to him,ALTERED HYPOTHESIS: An old man in a pink polo looks through a telescope with a large child standing next to him,An ugly young man in a pink polo looks through a telescope with a small child standing next to him,generado,"RATIONALES:
+An old man in a pink polo
+looks through a telescope
+with a small child standing next to him
+
+These elements in the hypothesis are also present in the premise, indicating that the premise supports or implies the hypothesis."
+173,sce_rationale,A woman in a blue apron is holding a container of ice cream.,A woman is in an apron.,A man is in an apron.,ALTERED HYPOTHESIS: A man is in an apron.,A woman is swimming in ice cream.,generado,"RATIONALES:
+A woman
+in an apron"
+174,sce_rationale,"A woman is sitting in a chair, while a man is going through the sport utility vehicle.",The woman  is sitting in a chair.,The woman is standing in a chair.,ALTERED HYPOTHESIS: The woman is standing in a chair.,The man is sitting in chair while his wife is bringing the vehicle.,generado,"RATIONALES:
+The woman is sitting in a chair
+A woman is sitting in a chair"
+176,sce_rationale,"A group walking in the middle of a walkway with a green divider, and a woman is walking by herself off to the right.",The group is taking a walk.,The group is running.,ALTERED HYPOTHESIS: The group is running.,The flock is taking a tour.,generado,"RATIONALES:
+A group
+taking a walk"
+177,sce_rationale,"A man, wearing a cap, is pushing a cart, on which large display boards are kept, on a road.",The person is pushing large display boards on a cart.,The person is pushing a bicycle on a cart.,ALTERED HYPOTHESIS: The person is pushing a bicycle on a cart.,The person is pulling large display boards on a cart.,generado,"RATIONALES:
+- The person
+- is pushing
+- a cart
+- on which large display boards are kept"
+179,sce_rationale,Two little boys are playing on stairs that have a carpet runner going down them.,Two little boys are playing.,Two little boys are playing on a slide.,ALTERED HYPOTHESIS: Two little boys are playing on a slide.,Two little boys are taking a nap.,generado,"RATIONALES:
+Two little boys 
+are playing"
+180,sce_rationale,A man in a green shirt is getting his feet wet in front of a wall showing a closeup picture of a face.,The man is in front of a wall.,The man is in front of a mirror.,ALTERED HYPOTHESIS: The man is in front of a mirror.,The woman is in front of a wall.,generado,"RATIONALES:
+in
+a
+wall"
+181,sce_rationale,A man wearing black pants and a helmet is riding a brown horse.,A man is wearing head protection.,A man is wearing head protection but not wearing pants.,ALTERED HYPOTHESIS: A man is wearing head protection but not wearing pants.,The man is on a white horse.,generado,"RATIONALES:
+A man is wearing head protection.
+helmet"
+185,sce_rationale,Woman adjusting her eyeglasses.,Woman adjusting her glasses.,Woman adjusting her contact lenses.,ALTERED HYPOTHESIS: Woman adjusting her contact lenses.,Woman breaks her eyeglasses.,generado,"RATIONALES:
+- her
+- glasses"
+186,sce_rationale,A four piece band plays a song on a medium-size stage.,The band is playing music on a stage.,The band is playing chess on a stage.,ALTERED HYPOTHESIS: The band is playing chess on a stage.,The band is playing punk rock music sitting on the ground.,generado,"RATIONALES:
+The band is playing music on a stage.
+The word ""playing"" implies music.
+The word ""stage"" implies a location for music performance."
+187,sce_rationale,A young boy in red leaping into sand at a playground.,A young boy jumps.,A young girl jumps.,ALTERED HYPOTHESIS: A young girl jumps.,A young girl jumps onto her friends sand castle at a playground.,generado,"RATIONALES:
+young
+boy
+jumps"
+189,sce_rationale,A man in green pants and blue shirt pushing a cart.,A man is pushing a cart.,A man is not pushing a cart.,ALTERED HYPOTHESIS: A man is not pushing a cart.,A woman pushing a cart.,generado,"RATIONALES:
+A man
+is pushing a cart"
+191,sce_rationale,Dog running with a purple toy in the snowy field.,A dog is running,A dog is flying,ALTERED HYPOTHESIS: A dog is flying,A dog is lying on the ground.,generado,"RATIONALES:
+- A
+- dog
+- is
+- running"
+192,sce_rationale,Dog running with a purple toy in the snowy field.,A dog is running,A dog is flying,ALTERED HYPOTHESIS: A dog is flying,A cat is excited.,generado,"RATIONALES:
+- A
+- dog
+- is
+- running"
+194,sce_rationale,Two people are participating in the sport fencing.,Two people are fencing.,"Two people are fencing, but they are not participating in a sport.","ALTERED HYPOTHESIS: Two people are fencing, but they are not participating in a sport.",Three people are fencing.,generado,"RATIONALES:
+Two
+people
+are
+participating
+in
+the
+sport
+fencing
+Two
+people
+are
+fencing"
+196,sce_rationale,A man talking into a microphone with a woman standing next to him.,The woman is next to the man with a microphone.,The woman is next to the man with a guitar.,ALTERED HYPOTHESIS: The woman is next to the man with a guitar.,The woman is sitting  in the chair next to the table.,generado,"RATIONALES:
+The woman
+next to the man
+with a microphone"
+197,sce_rationale,Two brown and white dogs running on a grassy but brown fenced yard.,The dogs are limited by a fence.,The dogs are not limited by a fence.,ALTERED HYPOTHESIS: The dogs are not limited by a fence.,The dogs can leave the yard at any time.,generado,"RATIONALES:
+a brown fenced yard
+by a fence"
+198,sce_rationale,A small dog runs to catch a ball.,The dog is running.,The dog is sleeping.,ALTERED HYPOTHESIS: The dog is sleeping.,A little dog chases a cat.,generado,"RATIONALES:
+The
+is
+running"
+199,sce_rationale,A small dog runs to catch a ball.,The dog is running.,The dog is sleeping.,ALTERED HYPOTHESIS: The dog is sleeping.,The dog is asleep.,generado,"RATIONALES:
+The
+is
+running"
+201,sce_rationale,There is a woman in a white tank top and camouflage pants with a big black belt on a stage holding a microphone.,The woman on a stage is holding a microphone.,The woman on a stage is holding a guitar.,ALTERED HYPOTHESIS: The woman on a stage is holding a guitar.,A woman is getting ready to get on stage and perform a dance while wearing a blue dress and black sneakers.,generado,"RATIONALES:
+The woman on a stage is holding a microphone.
+is 
+a 
+stage 
+holding 
+a 
+microphone"
+202,sce_rationale,Two gondola operators sit along a road in Italy.,The gondola operators are sitting along the road.,The gondola operators are standing along the road.,ALTERED HYPOTHESIS: The gondola operators are standing along the road.,The gondola operators are working without taking a break.,generado,"RATIONALES:
+The
+gondola
+operators
+are
+sitting"
+203,sce_rationale,"A middle-aged woman with red-hair, a white shirt, and a silver beaded necklace is holding a yellow cellphone against her ear while talking.",The red haired woman was talked to someone.,The red haired woman was not talked to someone.,ALTERED HYPOTHESIS: The red haired woman was not talked to someone.,The middle-aged woman had a gold necklace on.,generado,"RATIONALES:
+The red haired woman
+was talked to someone"
+204,sce_rationale,a dog jumps over the pole.,A dog jumps over a pole.,A dog jumps under a pole.,ALTERED HYPOTHESIS: A dog jumps under a pole.,dog is crawling under a pole,generado,"RATIONALES:
+- a 
+- dog 
+- jumps 
+- over 
+- a 
+- pole"
+205,sce_rationale,a dog jumps over the pole.,A dog jumps over a pole.,A dog jumps under a pole.,ALTERED HYPOTHESIS: A dog jumps under a pole.,A cat jumps over a pole.,generado,"RATIONALES:
+- a 
+- dog 
+- jumps 
+- over 
+- a 
+- pole"
+209,sce_rationale,An elderly woman with a tan nun uniform on and glasses is taking a picture with her camera.,A woman is capturing a moment using technology.,A man is capturing a moment using technology.,ALTERED HYPOTHESIS: A man is capturing a moment using technology.,A man is in a tan nun uniform.,generado,"RATIONALES:
+A woman
+is capturing
+using technology"
+210,sce_rationale,Expert snowboard is trying a new trick.,The person is performing tricks on the snow.,The person is performing tricks on the grass.,ALTERED HYPOTHESIS: The person is performing tricks on the grass.,The person is swimming in a pool.,generado,"RATIONALES:
+performing
+tricks
+on the snow"
+211,sce_rationale,Expert snowboard is trying a new trick.,The person is performing tricks on the snow.,The person is performing tricks on the grass.,ALTERED HYPOTHESIS: The person is performing tricks on the grass.,The person is snowboarding on top of a wave.,generado,"RATIONALES:
+performing
+tricks
+on the snow"
+212,sce_rationale,A black and white picture of a city street with a food vendor in the foreground.,The picture has a food vendor.,The picture has a food vendor and a black and white picture of a city street with a food vendor in the background.,ALTERED HYPOTHESIS: The picture has a food vendor and a black and white picture of a city street with a food vendor in the background.,The food vendor is not selling food.,generado,"RATIONALES:
+The picture has a food vendor.
+A black and white picture of a city street with a food vendor in the foreground."
+214,sce_rationale,A man touching a hanging strand of lamps.,A man has a hand extended.,A man has a hand extended and is not touching anything.,ALTERED HYPOTHESIS: A man has a hand extended and is not touching anything.,A man is reaching out to a strand of pearls.,generado,"RATIONALES:
+man
+touching
+has a hand extended"
+215,sce_rationale,A woman with a black purse and a red coat is sitting on a pillar of concrete.,The woman has taken a seat.,The woman has not taken a seat.,ALTERED HYPOTHESIS: The woman has not taken a seat.,The man is waiting for his boyfriend at the local bus stop.,generado,"RATIONALES:
+has taken
+a seat"

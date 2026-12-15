@@ -1,0 +1,101 @@
+idx,premise,hypothesis,gold_label,label_gpt-4.1-mini
+926,Five children sitting on a set of steps that are located outside.,Several kids are sitting outside near the stairway.,entailment,entailment
+3148,A rugby scrum is formed on field made almost entirely of mud.,The team is playing in mud.,entailment,entailment
+1128,A rainbow over buildings.,The rainbow is visible.,entailment,entailment
+1463,Young men wave flags in a crowd outside of a glassy building.,The men are waving flags.,entailment,entailment
+1606,"A black singer with short, spiked hair plays guitar and sings, while a bassist plays behind him.",Someone is singing.,entailment,entailment
+2524,An Asian man stands in front of an abandoned Chinatown storefront.,A man is standing in Chinatown.,entailment,neutral
+301,A person is about to roll the bowling ball attempting to hit bowling pins.,Someone is bowling and trying to do well.,entailment,neutral
+875,A man grips onto his walking stick as he hikes the rough terrain.,A man grips onto his walking stick while hiking.,entailment,entailment
+2874,The man in dark clothes and glasses sat on the rock with the baby.,the man sat with the baby,entailment,entailment
+311,Two men on opposing sports teams are at odds with each other and in the midst of a fight while another man stands in the back watching.,The men are on the opposite teams.,entailment,entailment
+3319,Two children play doctor with their baby sibling.,The children have been playing doctor.,entailment,entailment
+226,A man in blue jeans is sitting in front of a Canadian bank.,A man is sitting at a bank.,entailment,entailment
+3097,A man in period clothing stands behind a bar.,A  man is standing.,entailment,entailment
+1418,a man cooking food for a festival business in the city,A man cooking food for the festival.,entailment,entailment
+1297,A blond businessman in a suit walks on a sidewalk in a city.,A man is walking on a sidewalk.,entailment,entailment
+2651,A kid with a blue hat and braces holding onto a skateboard and appearing to give the impression that he is yelling.,A kid holds a skateboard.,entailment,entailment
+885,A large group of men in military garb standing on a field with a crowd behind them.,A large group of men are on a field.,entailment,entailment
+976,Mixed crowd playing a board game.,A group of different people is playing a board game.,entailment,entailment
+1283,Man in orange suit atop a power line.,A man in an orange suit is working the power line.,entailment,neutral
+426,A man and woman are apparantly laughing.,The couple laugh together.,entailment,neutral
+2311,Ride with a model biplane.,A model biplane is riding.,entailment,contradiction
+1355,"Someone dressed as Santa, Mrs. Claus, and two other people are riding in Santa's sleigh, pulled by a horse, through a snow covered city.","Two people dressed as Santa, Mrs. Claus, and two other people are being pulled by a horse",entailment,neutral
+2612,Person in red-checked jacket with fur collar and dark stocking cap with head bowed.,The person is keeping their head down,entailment,entailment
+3024,An elderly couple dancing in a restaurant while there grandson hides his face.,An elderly couple dancing in a restaurant.,entailment,entailment
+2684,A young girl is holding a long thin yellow balloon.,There is a girl holding a balloon.,entailment,entailment
+2767,"Several people on a beach, and a ball.",The people are on sand.,entailment,neutral
+1571,Three young girls chapping and texting on a cellphone.,Three girls are sending texts on their phones.,entailment,neutral
+1071,female ballerina doing a pose up on her toes of foot in a large room with a red floor.,A female balerina stands in the middle of a red floor on her toes.,entailment,entailment
+2593,A curly-haired male drummer and a guitarist on stage in the middle of a set.,A drummer and guitarist are on stage.,entailment,entailment
+1184,"A man tossing his son up in the air, but almost having him hit the ceiling.",A child is tossed in the air.,entailment,entailment
+1326,A man with a beer closes his eyes to smile.,A man is smiling with his beer.,entailment,entailment
+642,A white male in a purple shirt and black life vest is wave boarding and splashing lots of water around him.,The male is splashing lots of water around him.,entailment,entailment
+1474,The young couple are enjoying something to drink.,The drinks are being enjoyed by the young couple sipping on them.,entailment,entailment
+2366,A group of people are riding public transportation.,A group of people are catching a ride,entailment,entailment
+2753,A man sitting in a chair in the middle of a group of people.,A man is in the middle a group of people.,entailment,entailment
+1220,An elderly man opens a wine bottle while standing behind a bar.,An old man opens a wine bottle.,entailment,entailment
+2073,A yellow backhoe digging dirt and rocks in a field by a road.,A backhoe is digging dirt.,entailment,entailment
+2099,A little boy in blue is running through a pile of brown leaves.,boy playing in the leaves.,entailment,neutral
+149,A woman standing next to a car in the street speaking to the driver.,A woman is standing.,entailment,entailment
+1565,A man known as Deleon speaks at a Q&A.,Deleon is speaking in front of people.,entailment,entailment
+2320,Two small lacrosse players listen as they are instructed.,There are at least two people shown here.,entailment,entailment
+991,Two baseball players with black caps and red uniforms are playing baseball.,The two baseball players are playing baseball,entailment,entailment
+2088,Two female children are in a bath together.,the girls are wet,entailment,entailment
+1788,There is a produce section at a warehouse supermarket next to a deli counter.,The produce section is not far away from the deli counter.,entailment,entailment
+1526,"A man wearing a reddish beard, wife beater shirt, torn and dirty blue jeans, standing next to an aqua blue bench with a six pack of beer laying on its seat, and a young girl in a fuchsia pink shirt and striped pants, gazing up at him.",The man is wearing blue jeans.,entailment,entailment
+1381,A child runs with a football.,A child is moving his feet fast.,entailment,neutral
+3169,A little girl sweeps a sidewalk.,A child sweeps the sidewalk outdoors.,entailment,entailment
+1843,A man sleeps on a stack of folding carts in a park.,A man doesn't sit on the park grass.,entailment,entailment
+1328,"Two girls in pink on trampoline, one sitting and one jumping",the girls are jumping,entailment,neutral
+2778,A young Asian man in a blue shirt with a small beard and mustache takes notes with a pencil from a large book.,A man was taking notes.,entailment,entailment
+173,A girl in a white tank top posing with a guitar in front of a red Chevelle.,A girl in a white tank top.,entailment,entailment
+2210,Soccer player kneeling down to tie her shoe.,The football player ties her shoe.,entailment,entailment
+1848,"A young boy is dressed in a blue helmet, sweater, jeans and sneakers looks like he is going to go zip lining.","A boy got dressed in a sweater, jeans, and sneakers.",entailment,entailment
+2217,A vendor stands in his stall that is filled with candles.,the vendor is standing in his stall.,entailment,entailment
+608,Women security officers standing in a group with sunglasses on.,Women security officers standing in a group.,entailment,entailment
+191,A competition with a large crowd watching.,The crowd are watching the competition.,entailment,entailment
+1489,"A band consisting of a guitar payer, banjo player, and accordion player, performs as a group of middle-aged people dance on the dance floor.",The band is performing for a group of middles aged people.,entailment,entailment
+896,A horse or mule is pulling a man in a cart down a paved road.,A man rides a horse with a cart down a paved road.,entailment,contradiction
+1553,a man wearing a yellow shirt and white hard hat stands inside a crevice between two rock faces.,A man wearing a yellow shirt inspects a crevice between two rock faces.,entailment,neutral
+3016,"A man and a woman, formally dressed, stand in front of a tall structure, both looking out at the ocean.",The man and woman were looking at the ocean,entailment,entailment
+593,The rugby players are competing for the ball with onlookers nearby.,The players are competing for the ball.,entailment,entailment
+419,The boy in yellow shorts leaps from riverbank towards the river.,The boy is wearing yellow shorts.,entailment,entailment
+1745,Asian man standing under mailbox.,Man under a mailbox.,entailment,entailment
+1200,Professional bowler in mid throw.,A bowler rolls a bowling ball mid throw.,entailment,entailment
+1878,An old woman in a cowboy hat smokes a cigarette.,The old lady is wearing a cowboy hat.,entailment,entailment
+2143,"A man in a safety vest and black hat wearing rubber gloves is crouched down on a corner of an intersection, doing something with a stick.",A man is dressed in a way to be as safe as possible.,entailment,neutral
+3190,"A giant inflatable ball, taller than a man, is chased by two men in orange shirts.",two men chase a ball,entailment,entailment
+2892,A female in a pink shirt and black pants in a harness looks thrilled.,The woman is in a shirt and pants.,entailment,entailment
+339,Three people are staring at a small painting.,Three people looking at painting.,entailment,entailment
+842,A brown dog leaps into a swimming pool.,A brown dog is leaping into a pool.,entailment,entailment
+100,A man is jumping off the grass while holding onto a giant white balloon.,The man leapt while holding his balloon.,entailment,entailment
+273,A band is playing in a concert.,A band playing music outdoors.,entailment,neutral
+1343,Many people are crowding around a lady in a red shirt who is laying down hurt next to two bikes.,Many people are crowding around her.,entailment,entailment
+276,Three men draping a rope across a road.,Men draped a rope across the road to hang up the sign,entailment,neutral
+334,Two men handle a fishing net with a cloudy blue sky and concrete wall behind them.,Two men are handling fishing gear in cloudy weather.,entailment,entailment
+986,A woman enjoying some food with her thumb in her mouth.,Woman is eating food.,entailment,entailment
+2857,"Group of Police officers in uniform standing in a parking lot, smiling and talking.",The people are smiling.,entailment,entailment
+2345,Two young women are playing baseball and one is in the midst of catching the ball while the other throws it to her.,Girls are playing baseball.,entailment,entailment
+2150,A man in a black t-shirt jogs as others go about their day.,A man wearing a black shirt is jogging.,entailment,entailment
+3114,An Asian storefront with bikes and people walking.,The storefront has bikes.,entailment,entailment
+1374,Girl with a gray tank top and black pants standing by a carnival ride.,The boy was at the carnival. ,entailment,neutral
+2202,Man working on a sculpture.,A man works at his sculpture.,entailment,entailment
+1260,One dog chases another on the green grass.,Two dogs are chasing each other on the grass.,entailment,neutral
+1687,A man in a blue shirt and black shorts has an orange sun visor on his head.,The man is wearing an orange visor.,entailment,entailment
+1532,An archer releases his arrow while another awaits his turn.,The archer is releasing an arrow.,entailment,entailment
+1823,A man is carrying a plastic case over his head amongst a group of people.,The plastic case is over his head,entailment,entailment
+2840,A boy kicks a giant baseball while a group of children watch.,The boy is kicking a ball while the rest of the children are looking him.,entailment,entailment
+29,Three people trudge through the snow wearing snowshoes and using walking sticks.,Three people are in snow,entailment,entailment
+3306,Two kids playing with a dog.,The children playing with a dog.,entailment,entailment
+2827,Three children are by a waterway behind a house.,Three children are outdoors.,entailment,entailment
+2190,A man sitting on the left near a man walking along the side of a street with colorful buildings.,Two men were seen near each other by the colorful buildings.,entailment,entailment
+975,A ceremony with fired guns startles young children dressed in white and red.,A ceremony has fired guns.,entailment,entailment
+548,Two men are carrying on a conversation on a sidewalk.,Two men are talking on the sidewalk.,entailment,entailment
+1677,"Two people are sitting on a bench, and one women is standing by them.",The bench is occupied,entailment,entailment
+2946,An orange boat with three men in life jackets aboard is making a turn in an ocean setting.,Three men are on an orange boat in the ocean.,entailment,entailment
+1750,Three guys sitting on rocks looking at the scenery.,The people are not standing.,entailment,entailment
+2879,A Malaysian contestant is riding a bike on a trainer.,A malaysian contestant is on a trainer.,entailment,entailment
+1740,A brown boat is packed with goods and people.,There are people on the boat.,entailment,entailment
+351,A skier falls down a hill.,A skier falls down.,entailment,entailment
+2549,A woman traveler in blue jeans sits by a curb and waits.,A woman is waiting on a curb.,entailment,entailment
