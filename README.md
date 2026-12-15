@@ -33,7 +33,7 @@ Los notebooks están diseñados para ejecutarse en [Google Colab](https://colab.
 En primera fase se implementa el método de atribución de características propuesto.
 
 - [FA_GPT.ipynb](01_FA/FA_GPT.ipynb): experimentos con GPT-4.1 mini.
-- [FA_LLMA.ipynb](01_FA/FA_LLMA.ipynb): experimentos con Llama 3.1 8B.
+- [FA_LLAMA.ipynb](01_FA/FA_LLAMA.ipynb): experimentos con Llama 3.1 8B.
 
 Se utiliza el conjunto de datos [Counterfactually Augmented Data (CAD)](https://github.com/acmi-lab/counterfactually-augmented-data), cuya descarga y preparación se realizan desde los notebooks de esta fase.
 
